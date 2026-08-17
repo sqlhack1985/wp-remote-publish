@@ -1,0 +1,9 @@
+# Hello from wp-remote-publish
+
+This is a sample article body.
+
+You can publish it as a **draft** with:
+
+```bash
+python3 cli.py publish --url https://example.com/remote-publish.php --file examples/hello.txt --status draft
+```

@@ -1,0 +1,12 @@
+secret.txt
+*.pyc
+__pycache__/
+.DS_Store
+._*
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+.sites_cache.json
+settings.json
