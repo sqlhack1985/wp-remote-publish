@@ -1,7 +1,7 @@
 # wp-remote-publish
 
-[![CI](https://github.com/sqlhack1985/wp-remote-publish/actions/workflows/ci.yml/badge.svg)](https://github.com/sqlhack1985/wp-remote-publish/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/sqlhack1985/wp-remote-publish)](https://github.com/sqlhack1985/wp-remote-publish/releases)
 
 Tiny **open-source** toolkit for remote WordPress publishing:
 
